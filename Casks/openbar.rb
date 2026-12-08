@@ -3,8 +3,8 @@
 # fills in the version and checksum and pushes it to the tap on each release.
 
 cask "openbar" do
-  version "3.13.0"
-  sha256 "2a0171cf63cdced1f0379469911facaf28bb420c79bb618d869759f349c2d697"
+  version "3.14.0"
+  sha256 "d362498f22d95212a5cb3b12422844ff65d2534c40ccf019d6613164e9757b0d"
 
   url "https://github.com/wrr-studio/OpenBar/releases/download/v#{version}/Openbar-#{version}.dmg"
   name "Openbar"
@@ -31,6 +31,8 @@ cask "openbar" do
   depends_on macos: :sonoma
 
   app "Openbar.app"
+  # `openbar notify`, `openbar ask` and `openbar mcp` (docs/island-protocol.md).
+  binary "#{appdir}/Openbar.app/Contents/Helpers/openbar"
 
   # Openbar isn't notarized yet, so Gatekeeper would refuse to open it after
   # the download. The release DMG is the one GitHub serves for this tag, and
