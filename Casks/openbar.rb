@@ -3,8 +3,8 @@
 # fills in the version and checksum and pushes it to the tap on each release.
 
 cask "openbar" do
-  version "3.17.0"
-  sha256 "6ecddf7d83c10f3997e80afa1bf8bac7bd29e32becd3c192bbabb50ce9f4cf0a"
+  version "3.18.0"
+  sha256 "1bc0dc7e670c94d0c2b8f5fade231594d487466928eca585fa84d2f4cb5842f8"
 
   url "https://github.com/wrr-studio/OpenBar/releases/download/v#{version}/Openbar-#{version}.dmg"
   name "Openbar"
