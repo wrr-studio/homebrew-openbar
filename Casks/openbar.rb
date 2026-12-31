@@ -3,12 +3,12 @@
 # fills in the version and checksum and pushes it to the tap on each release.
 
 cask "openbar" do
-  version "3.20.0"
-  sha256 "3c3e2abd35540ea981ea61cc27ffdbc073a3b7ad9a4caf44d57184601211892d"
+  version "3.21.0"
+  sha256 "2df13851fc37f55c813e43364f559a73e31a6aa32ccbd692c346bdeff41fbce7"
 
   url "https://github.com/wrr-studio/OpenBar/releases/download/v#{version}/Openbar-#{version}.dmg"
   name "Openbar"
-  desc "Dynamic Island for the notch with your AI coding agents' sessions"
+  desc "Keeps your AI coding agents' sessions in one list and shows who needs you"
   homepage "https://openbar.run"
 
   # Every Mac release so far is a GitHub pre-release, which the default
